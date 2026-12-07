@@ -1,8 +1,8 @@
 cask "veloxdb" do
-  version "0.4.0"
+  version "0.5.0"
 
   on_arm do
-    sha256 "158123f26ecd561324117399a7e05559185b2da8e67103e4b35d106d7ff9d71f"
+    sha256 "4ce6eb22c81f524c218ed63eb9f3ff391f4889ae7a2b0d8b29a37ac4c2766ed5"
 
     url "https://github.com/veloxbase/veloxdb/releases/download/v#{version}/veloxdb_#{version}_aarch64.dmg"
   end
